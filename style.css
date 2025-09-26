@@ -1,0 +1,39 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;/*content-box*/
+}
+
+.exercice1{
+    margin-top: 5vh;
+    height:60vh;
+    border: solid black;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item1_1{
+    width:200px;
+    height:200px;
+    background-color: blue;
+
+}
+
+.exercice2{
+    display: flex;
+    justify-content: space-around;
+}
+
+.exercice3{
+    display: flex;
+    flex-wrap: wrap;
+    height:35vh;
+    justify-content: space-around;
+}
+
+.item3_1{
+    width: 15vh;
+    height: 20%;
+    background-color: green;
+}
